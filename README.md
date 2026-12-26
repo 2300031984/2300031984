@@ -1,41 +1,37 @@
 <h1 align="center">Hi 👋, I'm Chintala Sai Varun</h1>
-<h3 align="center">Cybersecurity | AI Security | Application Security | Software Engineering</h3>
+<h3 align="center">Cybersecurity | Application Security | AI Security | Security Automation</h3>
 
 <p align="center">
-Building secure software, automating security operations, and applying AI to solve modern cybersecurity challenges.
+Building secure software, investigating security risks, and automating cybersecurity workflows with practical engineering and AI.
 </p>
 
 ---
 
 # 👨‍💻 About Me
 
-🎓 Final-year Computer Science Engineering student passionate about **Cybersecurity**, **Application Security**, **AI Security**, and **Secure Software Development**.
+🎓 Computer Science and Engineering (CSE Honors) student at **Koneru Lakshmaiah Education Foundation (KL University)**, pursuing B.Tech (2023–2027).
 
-🔐 I enjoy building secure systems, discovering vulnerabilities, automating security workflows, and developing AI-powered cybersecurity solutions.
+🔐 Interested in **Application Security, Cybersecurity, AI Security, Threat Intelligence, and Secure Software Development**.
 
-💡 My experience includes:
-- Secure Backend Development
-- Threat Intelligence Automation
-- Web Application Penetration Testing
-- Malware Analysis
-- SOC Automation
-- AI Security Projects
+💡 I work across security testing and software engineering, with hands-on experience in:
+- Web application and API security testing
+- Threat intelligence collection and vulnerability prioritisation
+- Security operations automation and AI-assisted analysis
+- Backend development and REST API engineering
+- Malware analysis and network traffic investigation
 
-🛠 Hands-on experience through:
-- 100+ TryHackMe Labs
+🛠 Practical learning and security work:
+- 100+ hands-on labs on TryHackMe
 - PortSwigger Web Security Academy
-- PicoCTF Challenges
-- Responsible Bug Bounty Participation
-- Java Full Stack Internship
-- Multiple Cybersecurity Projects
+- PicoCTF challenges
+- Cybersecurity projects and open-source contributions
 
 🚀 Currently exploring:
-- AI Security
-- Detection Engineering
-- Secure SDLC
-- Threat Intelligence
-- DevSecOps
-- Open Source Cybersecurity
+- AI Security and LLM application security
+- Detection Engineering and SOC workflows
+- Secure SDLC and DevSecOps
+- Threat Intelligence and vulnerability management
+- Open-source software security
 
 ---
 
@@ -57,7 +53,6 @@ Building secure software, automating security operations, and applying AI to sol
 <a href="https://tryhackme.com/p/SaiVarun" target="_blank">
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red"/>
 </a>
-
 </p>
 
 ---
@@ -129,39 +124,56 @@ Building secure software, automating security operations, and applying AI to sol
 
 # 🏆 Certifications
 
-- ✅ AWS Certified Cloud Practitioner (CLF-C02)
-- ✅ Microsoft Certified: Security Operations Analyst Associate (SC-200)
-- ✅ Oracle Cloud Infrastructure AI Foundations Associate
+- AWS Certified Cloud Practitioner (CLF-C02)
+- Oracle Cloud Infrastructure AI Foundations Associate
+- Fortinet Network Security Associate — Cohort 13 (Completed)
+- Juniper Networking Cloud — Cohort 14 (Completed)
 
 ---
 
 # 🚀 Featured Projects
 
-- 🛡 **AI Cybersecurity Threat Intelligence & SOC Automation Platform**
-- 🔐 **RideConnect Web Application Penetration Testing Assessment**
-- 🦠 **Malware Analysis & Threat Detection Lab**
-- 🚖 **RideConnect Backend System**
-- 🤖 **AI Resume Analyzer**
+### 🛡 AI Cybersecurity Threat Intelligence & SOC Automation Platform
+A security operations platform that brings together vulnerability and threat intelligence, prioritises findings, uses AI-assisted analysis, and supports automated SOC workflows. Built with FastAPI, PostgreSQL, Streamlit, n8n, and Google Gemini.
+
+### 🔐 RideConnect Web Application Security Assessment
+Security assessment of a React and Spring Boot application, using OWASP testing guidance to examine web application and API security risks and document findings.
+
+### 🦠 Malware Analysis & Threat Detection Lab
+A hands-on lab for examining suspicious files and network activity, exploring malware behaviour, and experimenting with threat detection workflows using Python and security tooling.
+
+### 🚖 RideConnect Backend System
+Backend services and REST API development for a ride-sharing application, including application features and security-related components.
+
+### 🤖 AI Resume Analyzer
+An AI-powered resume analysis project that evaluates resume content against job descriptions using Google Gemini and retrieval-oriented components.
+
+---
+
+# 🤝 Open Source Contributions
+
+- **[btclib — PR #2676](https://github.com/btclib-org/btclib/pull/2676):** Fixed handling of empty integer input and added regression tests. Merged.
+- **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in Java.
 
 ---
 
 # 📚 Currently Learning
 
-- AI Security
-- Detection Engineering
-- Secure SDLC
-- Threat Intelligence
-- DevSecOps
-- Kubernetes
+- AI and LLM Application Security
+- Detection Engineering and SOC Automation
+- Secure SDLC and DevSecOps
+- Threat Intelligence and Vulnerability Management
+- Kubernetes and Cloud Security
 - Open Source Security
 
 ---
+
 # ✍️ Latest Technical Articles
 
-- 📝 **What 100+ TryHackMe Labs Taught Me About Cybersecurity**
-  - https://www.linkedin.com/pulse/what-100-tryhackme-labs-taught-me-cybersecurity-chintala-sai-varun-u2hcf/
+- **[What 100+ TryHackMe Labs Taught Me About Cybersecurity](https://www.linkedin.com/pulse/what-100-tryhackme-labs-taught-me-cybersecurity-chintala-sai-varun-u2hcf/)**
 
 ---
+
 # 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
