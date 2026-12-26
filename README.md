@@ -177,7 +177,7 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=false&include_all_commits=true&show_icons=true&rank_icon=github&custom_title=Chintala%20Sai%20Varun%27s%20GitHub%20Stats&cache_seconds=1800)
+![](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
 
 ![](https://streak-stats.demolab.com/?user=2300031984&theme=radical&hide_border=false)
 
