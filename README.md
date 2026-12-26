@@ -125,6 +125,7 @@ Building secure software, investigating security risks, and automating cybersecu
 # 🏆 Certifications
 
 - AWS Certified Cloud Practitioner (CLF-C02)
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
 - Oracle Cloud Infrastructure AI Foundations Associate
 - Fortinet Network Security Associate — Cohort 13 (Completed)
 - Juniper Networking Cloud — Cohort 14 (Completed)
