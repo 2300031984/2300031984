@@ -153,9 +153,12 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 🤝 Open Source Contributions
 
-- **[btclib — PR #2676](https://github.com/btclib-org/btclib/pull/2676):** Fixed handling of empty integer input and added regression tests. Merged.
-- **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in Java.
-
+- **[audio-toolkit — PR #23](https://github.com/hidekimaesaka/audio-toolkit/pull/23):** Added a beginner-friendly audio basics glossary covering samples, channels, frames, sample rates, and stereo duration examples; linked it from the contribution guide. Merged.
+- **[ctrlwhy — PR #35](https://github.com/DhanushKenkiri/ctrlwhy/pull/35):** Added Conda manifest detection and removed-package reporting for `environment.yml` / `environment.yaml`, including nested `pip:` dependencies and regression tests. Merged.
+- **[Mumbai commute-disruption — PR #61](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/61):** Normalized mixed clock inputs in commute-analysis endpoints, returned clear errors for invalid values, and added endpoint/unit tests. Merged.
+- **[Pinakin — PR #105](https://github.com/youngoat911/Pinakin/pull/105):** Added Windows x86_64 and macOS ARM64 CLI test-build artifacts to CI, with workflow conditions and contributor documentation. Merged.
+- **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in `MongoDatabase.getMongoDbConnection()`. Merged.
+- **[btclib — PR #2676](https://github.com/btclib-org/btclib/pull/2676):** Rejected empty integer inputs and added regression tests for empty strings, whitespace-only strings, and empty bytes. Merged.
 ---
 
 # 📚 Currently Learning
