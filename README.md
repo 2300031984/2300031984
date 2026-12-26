@@ -177,13 +177,11 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 📊 GitHub Stats
 
-<sub>Public repository statistics. Private repository data is not included in these hosted cards.</sub>
+![](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=false&include_all_commits=true)
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=true&include_all_commits=true&show_icons=true)](https://github.com/2300031984)
+![](https://streak-stats.demolab.com/?user=2300031984&theme=radical&hide_border=false)
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=2300031984&theme=radical&hide_border=true)](https://git.io/streak-stats)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=2300031984&theme=radical&hide_border=true&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5)](https://github.com/2300031984?tab=repositories)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=2300031984&theme=radical&hide_border=false&layout=compact)
 
 ---
 
