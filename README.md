@@ -153,12 +153,19 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 🤝 Open Source Contributions
 
-- **[audio-toolkit — PR #23](https://github.com/hidekimaesaka/audio-toolkit/pull/23):** Added a beginner-friendly audio basics glossary covering samples, channels, frames, sample rates, and stereo duration examples; linked it from the contribution guide. Merged.
-- **[ctrlwhy — PR #35](https://github.com/DhanushKenkiri/ctrlwhy/pull/35):** Added Conda manifest detection and removed-package reporting for `environment.yml` / `environment.yaml`, including nested `pip:` dependencies and regression tests. Merged.
-- **[Mumbai commute-disruption — PR #61](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/61):** Normalized mixed clock inputs in commute-analysis endpoints, returned clear errors for invalid values, and added endpoint/unit tests. Merged.
-- **[Pinakin — PR #105](https://github.com/youngoat911/Pinakin/pull/105):** Added Windows x86_64 and macOS ARM64 CLI test-build artifacts to CI, with workflow conditions and contributor documentation. Merged.
-- **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in `MongoDatabase.getMongoDbConnection()`. Merged.
-- **[btclib — PR #2676](https://github.com/btclib-org/btclib/pull/2676):** Rejected empty integer inputs and added regression tests for empty strings, whitespace-only strings, and empty bytes. Merged.
+**20 merged pull requests** across multiple open-source repositories, spanning security fixes, privacy safeguards, test reliability, accessibility, backend behaviour, and developer documentation.
+
+Rather than listing every contribution here, these are selected highlights:
+
+- **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in database connection initialisation.
+- **[Shipli — PR #19](https://github.com/lueli11/shipli/pull/19):** Added per-page browser titles while preserving project ownership and visibility checks to prevent metadata leaks.
+- **[Browser Sense — PRs #65 and #66](https://github.com/Veer376/browser-sense/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged):** Hardened browser automation by rejecting unsupported date/time field replacements and unknown device names.
+- **[BreakLab — PR #87](https://github.com/d1vyom/BreakLab/pull/87):** Added validated contributor credits with schema checks and browser tests.
+- **[ctrlwhy — PR #35](https://github.com/DhanushKenkiri/ctrlwhy/pull/35):** Added Conda dependency detection, including nested pip dependencies, and removed-package reporting.
+- **[Mumbai Commute Disruption — PR #62](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/62):** Prevented stale analysis responses when commute inputs change by cancelling outdated requests.
+
+**More contributions:** [Browse all merged PRs](https://github.com/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged) · [View my GitHub activity](https://github.com/2300031984)
+
 ---
 
 # 📚 Currently Learning
