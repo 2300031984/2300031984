@@ -153,13 +153,15 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 🤝 Open Source Contributions
 
-**21 merged pull requests** across multiple open-source repositories, spanning security fixes, privacy safeguards, test reliability, accessibility, backend behaviour, and developer documentation.
+**24 merged pull requests** across multiple open-source repositories, spanning security fixes, privacy safeguards, test reliability, accessibility, backend behaviour, and developer documentation.
 
 Rather than listing every contribution here, these are selected highlights:
 
 - **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in database connection initialisation.
 - **[Shipli — PR #19](https://github.com/lueli11/shipli/pull/19):** Added per-page browser titles while preserving project ownership and visibility checks to prevent metadata leaks.
 - **[Shipli — PR #38](https://github.com/lueli11/shipli/pull/38):** Added validated nginx and Caddy SNI passthrough example configurations.
+- **[AfterFrame — PRs #50 and #51](https://github.com/gudakesh07/AfterFrame/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged):** Showed the selected solid color name and exposed the privacy region selection state with `aria-pressed`.
+- **[Pocket Projects — PR #52](https://github.com/AnandPandey/pocket-projects/pull/52):** Added an `.editorconfig` file to standardise editor settings across the project.
 - **[Browser Sense — PRs #65 and #66](https://github.com/Veer376/browser-sense/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged):** Hardened browser automation by rejecting unsupported date/time field replacements and unknown device names.
 - **[BreakLab — PR #87](https://github.com/d1vyom/BreakLab/pull/87):** Added validated contributor credits with schema checks and browser tests.
 - **[ctrlwhy — PR #35](https://github.com/DhanushKenkiri/ctrlwhy/pull/35):** Added Conda dependency detection, including nested pip dependencies, and removed-package reporting.
