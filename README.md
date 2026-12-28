@@ -42,11 +42,11 @@ Building secure software, investigating security risks, and automating cybersecu
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/2300031984" target="_blank">
+<a href="https://github.com/chintalasaivarun" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://2300031984.github.io/PORTFOLIO_AUDIT/" target="_blank">
+<a href="https://chintalasaivarun.github.io/PORTFOLIO_AUDIT/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -160,14 +160,14 @@ Rather than listing every contribution here, these are selected highlights:
 - **[OWASP Security Shepherd — PR #1064](https://github.com/OWASP/SecurityShepherd/pull/1064):** Fixed MongoClient double-checked locking in database connection initialisation.
 - **[Shipli — PR #19](https://github.com/lueli11/shipli/pull/19):** Added per-page browser titles while preserving project ownership and visibility checks to prevent metadata leaks.
 - **[Shipli — PR #38](https://github.com/lueli11/shipli/pull/38):** Added validated nginx and Caddy SNI passthrough example configurations.
-- **[AfterFrame — PRs #50 and #51](https://github.com/gudakesh07/AfterFrame/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged):** Showed the selected solid color name and exposed the privacy region selection state with `aria-pressed`.
+- **[AfterFrame — PRs #50 and #51](https://github.com/gudakesh07/AfterFrame/pulls?q=is%3Apr+author%3Achintalasaivarun+is%3Amerged):** Showed the selected solid color name and exposed the privacy region selection state with `aria-pressed`.
 - **[Pocket Projects — PR #52](https://github.com/AnandPandey/pocket-projects/pull/52):** Added an `.editorconfig` file to standardise editor settings across the project.
-- **[Browser Sense — PRs #65 and #66](https://github.com/Veer376/browser-sense/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged):** Hardened browser automation by rejecting unsupported date/time field replacements and unknown device names.
+- **[Browser Sense — PRs #65 and #66](https://github.com/Veer376/browser-sense/pulls?q=is%3Apr+author%3Achintalasaivarun+is%3Amerged):** Hardened browser automation by rejecting unsupported date/time field replacements and unknown device names.
 - **[BreakLab — PR #87](https://github.com/d1vyom/BreakLab/pull/87):** Added validated contributor credits with schema checks and browser tests.
 - **[ctrlwhy — PR #35](https://github.com/DhanushKenkiri/ctrlwhy/pull/35):** Added Conda dependency detection, including nested pip dependencies, and removed-package reporting.
 - **[Mumbai Commute Disruption — PR #62](https://github.com/CoderSoham345/Mumbai_commute-disruption/pull/62):** Prevented stale analysis responses when commute inputs change by cancelling outdated requests.
 
-**More contributions:** [Browse all merged PRs](https://github.com/pulls?q=is%3Apr+author%3A2300031984+is%3Amerged) · [View my GitHub activity](https://github.com/2300031984)
+**More contributions:** [Browse all merged PRs](https://github.com/pulls?q=is%3Apr+author%3Achintalasaivarun+is%3Amerged) · [View my GitHub activity](https://github.com/chintalasaivarun)
 
 ---
 
@@ -190,29 +190,29 @@ Rather than listing every contribution here, these are selected highlights:
 
 # 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=2300031984&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-stats.vercel.app/api?username=chintalasaivarun&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
 
-![](https://streak-stats.demolab.com/?user=2300031984&theme=radical&hide_border=false)
+![](https://streak-stats.demolab.com/?user=chintalasaivarun&theme=radical&hide_border=false)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=2300031984&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=chintalasaivarun&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
 # 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=2300031984&theme=radical&no-frame=false&no-bg=true&margin-w=8)
+![](https://github-profile-trophy.vercel.app/?username=chintalasaivarun&theme=radical&no-frame=false&no-bg=true&margin-w=8)
 
 ---
 
 # 📈 Top Contributed Repository
 
-![](https://github-contributor-stats.vercel.app/api?username=2300031984&limit=5&theme=radical&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=chintalasaivarun&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
 ---
 
 # 👀 Profile Visitors
 
-![](https://komarev.com/ghpvc/?username=2300031984&label=Profile%20Views&color=00bcd4&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=chintalasaivarun&label=Profile%20Views&color=00bcd4&style=for-the-badge)
 
 ---
 
