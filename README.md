@@ -153,7 +153,7 @@ An AI-powered resume analysis project that evaluates resume content against job 
 
 # 🤝 Open Source Contributions
 
-**24 merged pull requests** across multiple open-source repositories, spanning security fixes, privacy safeguards, test reliability, accessibility, backend behaviour, and developer documentation.
+**25 merged pull requests** across multiple open-source repositories, spanning security fixes, privacy safeguards, test reliability, accessibility, backend behaviour, and developer documentation.
 
 Rather than listing every contribution here, these are selected highlights:
 
